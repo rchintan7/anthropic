@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Outfit', 'Inter', sans-serif;
+  background-color: #060913;
+  color: #f3f4f6;
+}
+
+/* Custom scrollbars for sidebars and messages */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(6, 9, 19, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
+
+/* Smooth fade-in utility */
+.fade-in {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cyber theme responses text content rendering styling */
+.prose-cyber {
+  line-height: 1.6;
+}
+.prose-cyber p {
+  margin-bottom: 0.85rem;
+}
+.prose-cyber p:last-child {
+  margin-bottom: 0;
+}
+.prose-cyber pre {
+  background: #0d111c;
+  color: #f3f4f6;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  margin: 0.85rem 0;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  border: 1px solid #1f2937;
+}
+.prose-cyber code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  background: #1e1b4b; /* Deep purple tint */
+  color: #c084fc; /* Violet */
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
+}
+.prose-cyber pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+.prose-cyber ul {
+  list-style-type: disc;
+  margin-left: 1.25rem;
+  margin-bottom: 0.85rem;
+}
+.prose-cyber ol {
+  list-style-type: decimal;
+  margin-left: 1.25rem;
+  margin-bottom: 0.85rem;
+}
+.prose-cyber li {
+  margin-bottom: 0.3rem;
+}
+.prose-cyber strong {
+  color: #ffffff;
+  font-weight: 600;
+}
